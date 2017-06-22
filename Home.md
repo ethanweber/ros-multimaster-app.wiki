@@ -1,17 +1,19 @@
 Welcome to the ros-multimaster-app wiki!
 
-Using this wiki to document app functionalities, both those desired and those implemented.
+We are using this wiki to document app functionalities, both those desired and those implemented.
 
+4 major divisions of this project = { Client-side app, Connecting computers, Routing topics, Routing services}
 
 ***
 
-## 4 major divisions of the project
-
 ### The client-side app (UI/UX)
 
-Want to be able to 
+The web application has a header bar with a title and buttons for:
+- Saving configurations
+- Loading configurations
+- Changing the theme/style of the app
 
-Divided up into 4 different blocks (sections of the UI in different colors).
+The rest of the app is divided into 4 different blocks (sections of the app in different colors).
 
 Top left is the **computer block** which is used for:
 - Adding connections to ROS websockets
