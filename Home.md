@@ -32,10 +32,26 @@ Bottom right is the **services block**, which is used for:
 - Adding services to route between connected ROS websockets (computers)
 - The available computer names, service names, and service types are select menus or autocomplete for ease of use
 
+***
 
 ### Handling connections to computers
 
+Information about how the connections to different ROS websockets is handled.
+
+***
+
+
 ### Routing ROSTopics
 
+***
+
 ### Routing ROSServices
+
+***
+
+#### Developer Notes
+Check out the [Github wiki](https://github.com/ethanweber/ros-multimaster-app/wiki) for more information!
+
+
+1. In an old version of rosbridge_suite, there is a 10ms delay when sending messages. It's important to use the newest version. I ran into this problem when testing with a XWAM robot with old software in the MERS lab.
 
